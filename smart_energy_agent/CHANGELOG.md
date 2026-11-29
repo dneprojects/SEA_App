@@ -2,6 +2,9 @@
 
 ## 0.15.0
 
+- Aktionen: die Suche im Reiter „Aktionen“ des Auswahlfensters findet auch die Home-Assistant-Dienste – ein Tipp legt die Aktion an (sie suchte nur unter schon angelegten Aktionen, die Liste war sofort leer); der Knopf „+ Neue Aktion“ entfällt
+- Auswahl der Ladegrenze: die Ziel-Ladestand-Entität eines Autos steht oben, auch als Konfigurations-Entität mit englischem Namen (Mercedes „Target state of charge“ stand ohne Suche nicht in der Liste)
+- Aktionen: die Dienst-Suche findet auch über den Namen der Integration (z. B. „mercedes“) und die Felder des Dienstes
 - Aktionen: angelegt, bearbeitet und gewählt im Auswahlfenster über den Umschalter „Entitäten / Aktionen“ statt in einer eigenen Karte der Einrichtung
 - Aktionen: der Dienst wird über eine eigene Suchliste gewählt (Wörter aus Name, Kennung oder Beschreibung) – die Vorschlagsliste des Browsers erschien im Home-Assistant-Panel nicht
 - Aktionen: wo ein Gerät keine Entität zum Schalten oder Setzen hat, sondern nur einen Home-Assistant-Dienst (z. B. die Ladegrenze eines Mercedes), wird eine Aktion angelegt und wie eine Entität gewählt – das Formular kommt aus der Beschreibung des Dienstes in Home Assistant; ein Auto mit Mindest-Ladestand, das SEA nicht steuern kann, meldet das jetzt
