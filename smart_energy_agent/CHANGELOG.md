@@ -2,6 +2,7 @@
 
 ## 0.15.0
 
+- Aktionen: wo ein Gerät keine Entität zum Schalten oder Setzen hat, sondern nur einen Home-Assistant-Dienst (z. B. die Ladegrenze eines Mercedes), wird eine Aktion angelegt und wie eine Entität gewählt – das Formular kommt aus der Beschreibung des Dienstes in Home Assistant; ein Auto mit Mindest-Ladestand, das SEA nicht steuern kann, meldet das jetzt
 - Heizkreis-Führung: zurück aus dem Urlaub gilt wieder die Heizkurve von vor dem Urlaub – die während des Urlaubs gelernte Absenkung verfällt (die Fußbodenheizung kam mit −2,5 K zurück)
 - Vorheizen: ohne Raummodell und ohne gelernte Rate heißt der Vorheizbeginn „nach Standardwert (noch nichts gelernt)“ statt „nach gelernter Aufheizrate“
 - Wärme- und Wasserzähler: ein neu eingetragener Zähler übernimmt seinen Verlauf aus der Home-Assistant-Statistik – Kennlinie und Auswertungen rechnen sofort damit statt erst nach Tagen
