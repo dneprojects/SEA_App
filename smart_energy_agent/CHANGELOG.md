@@ -2,6 +2,8 @@
 
 ## 0.15.0
 
+- Aktionen: das Ziel eines Dienstes wird über das Auswahlfenster gewählt – nur Entitäten, die der Dienst annimmt
+- Aktionen: Speichern lässt den Editor offen – darunter erscheint „Testen“, der Knopf heißt „Schließen“, bis wieder etwas geändert ist
 - Aktionen: die Entität der Rückmeldung wird über das Auswahlfenster gewählt (nur Entitäten, das Gerät der Aktion oben) statt als Kennung eingetippt
 - Aktionen: die Suche im Reiter „Aktionen“ des Auswahlfensters findet auch die Home-Assistant-Dienste – ein Tipp legt die Aktion an (sie suchte nur unter schon angelegten Aktionen, die Liste war sofort leer); der Knopf „+ Neue Aktion“ entfällt
 - Auswahl der Ladegrenze: die Ziel-Ladestand-Entität eines Autos steht oben, auch als Konfigurations-Entität mit englischem Namen (Mercedes „Target state of charge“ stand ohne Suche nicht in der Liste)
