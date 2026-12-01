@@ -2,7 +2,8 @@
 
 ## 0.15.0
 
-- Auto mit Ladegrenze als Steuerung: beim Abstecken setzt SEA die Grenze auf den Wert zurück, den das Auto vor dem Anstecken hatte – nicht mehr auf den Höchst-Ladestand aus SEA (abgesteckt blieb z. B. 30 % stehen oder wurde 90 %)
+- Auto mit Ladegrenze als Steuerung: die Grenze bleibt die des Autos – SEA schaltet nur zwischen ihr und dem kleinsten Wert und stellt sie beim Abstecken wieder her (SEA schrieb seinen Höchst-Ladestand hinein, abgesteckt blieb z. B. 30 % stehen)
+- Vorgaben und Sofort laden: ein Ziel über der Ladegrenze im Auto fragt nach – Grenze bis zum Erreichen anheben (dann zurück) oder Grenze behalten
 - Aktionen: der Test wartet auf die Rückmeldung und meldet „angekommen“ oder „nicht bestätigt“ (er zeigte sofort den alten Stand, z. B. 90 nach dem Senden von 80)
 - Aktionen: das Ziel eines Dienstes wird über das Auswahlfenster gewählt – nur Entitäten, die der Dienst annimmt
 - Aktionen: Speichern lässt den Editor offen – darunter erscheint „Testen“, der Knopf heißt „Schließen“, bis wieder etwas geändert ist
