@@ -2,6 +2,9 @@
 
 ## 0.15.0
 
+- Sicherheit: Seite und Einstellungen antworten nur noch über die Home-Assistant-Oberfläche – eine andere App im internen Netz konnte über SEA Akku, Wallbox, Heizung und Home-Assistant-Dienste steuern; die Schnittstelle der Habitron-Integration bleibt mit ihrem Schlüssel erreichbar
+- Sicherheit: der Schlüssel der Habitron-Schnittstelle liegt im privaten App-Ordner statt in der Samba-Freigabe – ein vorhandener wird übernommen, die Integration bleibt verbunden
+- Eigene Regeln: eine Regel falscher Form (Aktion ohne Entitäts-Kennung, zu tief verschachtelt, zu groß) wird nicht gespeichert
 - Auto mit Ladegrenze als Steuerung: die Grenze bleibt die des Autos – SEA schaltet nur zwischen ihr und dem kleinsten Wert und stellt sie beim Abstecken wieder her (SEA schrieb seinen Höchst-Ladestand hinein, abgesteckt blieb z. B. 30 % stehen)
 - Vorgaben und Sofort laden: ein Ziel über der Ladegrenze im Auto fragt nach – Grenze bis zum Erreichen anheben (dann zurück) oder Grenze behalten
 - Aktionen: der Test wartet auf die Rückmeldung und meldet „angekommen“ oder „nicht bestätigt“ (er zeigte sofort den alten Stand, z. B. 90 nach dem Senden von 80)
