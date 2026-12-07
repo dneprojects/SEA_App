@@ -2,6 +2,7 @@
 
 ## 0.15.0
 
+- Temperaturabsenkung: jeder Raum zeigt seine Werte als Felder mit Namen darüber (Komfort, Eco, Komfort ab, Vorausschauend, Eigener Plan, Speichern) statt in einer umbrechenden Zeile; „wie Wohnung“ nennt den Wert der Wohnung
 - Sicherheit: Seite und Einstellungen antworten nur noch über die Home-Assistant-Oberfläche – eine andere App im internen Netz konnte über SEA Akku, Wallbox, Heizung und Home-Assistant-Dienste steuern; die Schnittstelle der Habitron-Integration bleibt mit ihrem Schlüssel erreichbar
 - Sicherheit: der Schlüssel der Habitron-Schnittstelle liegt im privaten App-Ordner statt in der Samba-Freigabe – ein vorhandener wird übernommen, die Integration bleibt verbunden
 - Eigene Regeln: eine Regel falscher Form (Aktion ohne Entitäts-Kennung, zu tief verschachtelt, zu groß) wird nicht gespeichert
