@@ -2,6 +2,28 @@
 
 ## 0.15.0
 
+- Oberfläche im gemeinsamen Habitron-Rahmen wie der Smart Configurator: roter Kopf mit Zeichen und Version, Menü links mit Logo, dunkelrote Leiste unten, Schrift Segoe UI
+- Hilfe (F1, ?) öffnet rechts neben der Seite wie in den anderen Habitron-Apps – die Seite bleibt stehen; Esc, noch einmal ? oder ein Klick daneben schließt
+- Eingabefeld mit Fokus: dunkelroter Strich links vor der Beschriftung, Feld mit dunkelrotem Rand statt rosa Ring
+- Verbindung zu Home Assistant und Uhrzeit der letzten Daten links unten in der roten Leiste, auf jeder Seite; gelber Punkt, wenn keine neuen Daten kommen
+- Vorgaben im Habitron-Aussehen: Karten, Felder, Knöpfe, Tabellen und Hinweise wie im Smart Configurator
+- Seitentitel ohne Symbol – Symbole nur im Menü
+- Erklärungen und Dialoge als Habitron-Fenster: Knöpfe bleiben unten sichtbar, Esc oder ein Klick daneben schließt, der Fokus kehrt zum Knopf zurück
+- Heute im Habitron-Aussehen: Kennzahlen als Kacheln, Hinweise mit × im Kopf, Plan und Energiebilanz wie im Smart Configurator; am Telefon untereinander
+- Strategien: Einleitungen knapp, Erklärungen in der Hilfe (ⓘ)
+- Hinweise auf „Heute“ knapp: was los ist im Text, was zu tun ist hinter dem (i); ohne Warnzeichen im Titel
+- Energiefluss am PC halb so hoch: Verbraucher kleiner in einer Spalte, Namen daneben; keine Linie kreuzt mehr eine Beschriftung
+- Energiebilanz: Autarkie und Eigenverbrauch als Balken mit Wert
+- Analysen knapper: Energiebilanz nur mit Werten (Bezugskosten und Einspeisevergütung als eigene Zeilen), Erklärungen von Tarifvergleich, Investition und Heizung hinter dem (i); Ersparnis am Telefon ohne Balkenspalte
+- Energieeffizienz des Hauses: kurze Begriffe, Energieklasse als eigene Zeile; am Telefon jeder Begriff in einer Zeile
+- Status: Karte „Netz“ statt „Netz (Bezug/Einspeisung)“
+- Verlauf im Habitron-Aussehen: Zeitraum als Umschalter, freie Spanne in einer Zeile, Diagramme ohne Kasten in voller Kartenbreite (Scrollen nur am Telefon), Ladevorgänge als Tabelle; Erklärungen hinter dem (i)
+- Einrichtung im Habitron-Aussehen: jedes Gerät, Fahrzeug und jeder Raum als aufklappbare Unterkarte mit „Entfernen“ am Ende, Anzahl je Gattung; Entitäten mit Namen, ✎ und × in einer Spalte; Listen mit „+ Eintrag“ darunter
+- Analysen im Habitron-Aussehen: aufklappbare Karten, Zeitraum als Umschalter, Tabellen und Kennwerte wie im Smart Configurator; Einleitungen knapp
+- Status: Kennwerte als Name · Wert mit (i) (Wirkungsgrad, Kapazität, Zustand, Prognose); Kartenkopf ohne doppelte Gattung, veraltete Werte auch an der geschlossenen Karte
+- Status: „Jetzt“ und Tageswerte der PV-Prognose zeigen gemessen zuerst und sagen, dass sie für alle Anlagen gelten
+- Heute: Energiefluss klappt mit einem Pfeil auf statt „+“; Plan nennt „Ziel“ und „Steuerung“, die Erklärung steht hinter dem (i)
+- Status im Habitron-Aussehen: aufklappbare Karten, Messwerte als Tabelle (Name, Kennung, Takt · Wert), Werte brechen am Telefon nicht mehr um
 - Temperaturabsenkung: jeder Raum zeigt seine Werte als Felder mit Namen darüber (Komfort, Eco, Komfort ab, Vorausschauend, Eigener Plan, Speichern) statt in einer umbrechenden Zeile; „wie Wohnung“ nennt den Wert der Wohnung
 - Sicherheit: Seite und Einstellungen antworten nur noch über die Home-Assistant-Oberfläche – eine andere App im internen Netz konnte über SEA Akku, Wallbox, Heizung und Home-Assistant-Dienste steuern; die Schnittstelle der Habitron-Integration bleibt mit ihrem Schlüssel erreichbar
 - Sicherheit: der Schlüssel der Habitron-Schnittstelle liegt im privaten App-Ordner statt in der Samba-Freigabe – ein vorhandener wird übernommen, die Integration bleibt verbunden
