@@ -18,6 +18,8 @@
 - Energieeffizienz des Hauses: kurze Begriffe, Energieklasse als eigene Zeile; am Telefon jeder Begriff in einer Zeile
 - Status: Karte „Netz“ statt „Netz (Bezug/Einspeisung)“
 - Verlauf im Habitron-Aussehen: Zeitraum als Umschalter, freie Spanne in einer Zeile, Diagramme ohne Kasten in voller Kartenbreite (Scrollen nur am Telefon), Ladevorgänge als Tabelle; Erklärungen hinter dem (i)
+- Hilfe gleitet von rechts herein und wieder hinaus
+- Speichern nur nach einer Änderung: Regeln, Lizenz, Aktion und die Auswahl-Dialoge; ungespeicherte Regeln fragen beim Seitenwechsel nach
 - Einrichtung im Habitron-Aussehen: jedes Gerät, Fahrzeug und jeder Raum als aufklappbare Unterkarte mit „Entfernen“ am Ende, Anzahl je Gattung; Entitäten mit Namen, ✎ und × in einer Spalte; Listen mit „+ Eintrag“ darunter
 - Analysen im Habitron-Aussehen: aufklappbare Karten, Zeitraum als Umschalter, Tabellen und Kennwerte wie im Smart Configurator; Einleitungen knapp
 - Status: Kennwerte als Name · Wert mit (i) (Wirkungsgrad, Kapazität, Zustand, Prognose); Kartenkopf ohne doppelte Gattung, veraltete Werte auch an der geschlossenen Karte
