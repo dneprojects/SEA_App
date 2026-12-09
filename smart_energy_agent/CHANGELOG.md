@@ -19,6 +19,8 @@
 - Energieeffizienz des Hauses: kurze Begriffe, Energieklasse als eigene Zeile; am Telefon jeder Begriff in einer Zeile
 - Status: Karte „Netz“ statt „Netz (Bezug/Einspeisung)“
 - Verlauf im Habitron-Aussehen: Zeitraum als Umschalter, freie Spanne in einer Zeile, Diagramme ohne Kasten in voller Kartenbreite (Scrollen nur am Telefon), Ladevorgänge als Tabelle; Erklärungen hinter dem (i)
+- Knöpfe und Eingabefelder wie in den anderen Habitron-Apps: Knöpfe hell warmgrau, Hauptknopf dunkel, ohne Rot; ein Knopf neben einem Feld ist so hoch wie das Feld
+- Dialog mit ungespeicherten Änderungen: Abbrechen, Esc oder ein Klick daneben fragen erst „Änderungen verwerfen?“ – „Zurück“ behält sie
 - Tabellenköpfe dunkel mit weißer Schrift, wie in den anderen Habitron-Apps, auch in der Dokumentation
 - Blättern am Seitenende wie in den anderen Habitron-Apps, jetzt auch mit Pfeil hoch/runter
 - Hilfe gleitet von rechts herein und wieder hinaus
