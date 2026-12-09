@@ -1,12 +1,11 @@
 # Home Assistant App (formerly add-on) configuration for Smart Energy Agent.
-# Phase 1: entity discovery, curation and monitoring
 name: Smart Energy Agent (Beta)
-version: "0.15.0-beta.136"
+version: "1.0.0-beta.0"
 slug: smart_energy_agent_beta
 description: >-
-  Detects energy-related HA entities (power, energy, PV, grid, battery,
-  consumers), classifies them and shows them live. Foundation for the later
-  tariff- and PV-optimized control. (Phase 1: monitoring and curation.)
+  Energy manager for Home Assistant: uses PV surplus and cheap tariffs for
+  battery, wallbox, heat pump, hot water and appliances, plans the day ahead
+  and shows what it saves.
 url: "https://github.com/dneprojects/SEA_App"
 # Preferred reference: the generic multi-arch manifest image published by the
 # CI workflow (publish-multi-arch-manifest). The Supervisor resolves the right
