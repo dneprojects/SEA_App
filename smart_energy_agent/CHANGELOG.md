@@ -2,6 +2,9 @@
 
 ## 0.15.0
 
+- Ladevorgänge (Verlauf) und Räume (Analysen) sortierbar: Klick auf einen Spaltenkopf, noch einmal dreht die Richtung; die Wahl bleibt gespeichert, Summe bleibt unten
+- Tabellen: Kopfzeile mit denselben Ecken wie ihr Rahmen, keine runden Köpfe im eckigen Kasten
+- Verlauf: Heute, Tag, Woche, Monat, Jahr, bis jetzt und ◀ ▶ stellen die Datumsfelder sofort auf den gewählten Zeitraum
 - Handbuch neu: kurz und im gemeinsamen Habitron-Rahmen mit Pfad, Suche, Inhalt, Glossar, Drucken und eigenem Tab; neue Bilder, Bedienung mit der Tastatur; die Hilfe springt zur passenden Stelle
 - Oberfläche im gemeinsamen Habitron-Rahmen wie der Smart Configurator: roter Kopf mit Zeichen und Version, Menü links mit Logo, dunkelrote Leiste unten, Schrift Segoe UI
 - Hilfe (F1, ?) öffnet rechts neben der Seite wie in den anderen Habitron-Apps – die Seite bleibt stehen; Esc, noch einmal ? oder ein Klick daneben schließt
