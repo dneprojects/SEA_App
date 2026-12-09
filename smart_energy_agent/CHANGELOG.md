@@ -2,6 +2,7 @@
 
 ## 0.15.0
 
+- Handbuch neu: kurz und im gemeinsamen Habitron-Rahmen mit Pfad, Suche, Inhalt, Glossar, Drucken und eigenem Tab; neue Bilder, Bedienung mit der Tastatur; die Hilfe springt zur passenden Stelle
 - Oberfläche im gemeinsamen Habitron-Rahmen wie der Smart Configurator: roter Kopf mit Zeichen und Version, Menü links mit Logo, dunkelrote Leiste unten, Schrift Segoe UI
 - Hilfe (F1, ?) öffnet rechts neben der Seite wie in den anderen Habitron-Apps – die Seite bleibt stehen; Esc, noch einmal ? oder ein Klick daneben schließt
 - Eingabefeld mit Fokus: dunkelroter Strich links vor der Beschriftung, Feld mit dunkelrotem Rand statt rosa Ring
@@ -18,6 +19,7 @@
 - Energieeffizienz des Hauses: kurze Begriffe, Energieklasse als eigene Zeile; am Telefon jeder Begriff in einer Zeile
 - Status: Karte „Netz“ statt „Netz (Bezug/Einspeisung)“
 - Verlauf im Habitron-Aussehen: Zeitraum als Umschalter, freie Spanne in einer Zeile, Diagramme ohne Kasten in voller Kartenbreite (Scrollen nur am Telefon), Ladevorgänge als Tabelle; Erklärungen hinter dem (i)
+- Tabellenköpfe dunkel mit weißer Schrift, wie in den anderen Habitron-Apps, auch in der Dokumentation
 - Blättern am Seitenende wie in den anderen Habitron-Apps, jetzt auch mit Pfeil hoch/runter
 - Hilfe gleitet von rechts herein und wieder hinaus
 - Speichern nur nach einer Änderung: Regeln, Lizenz, Aktion und die Auswahl-Dialoge; ungespeicherte Regeln fragen beim Seitenwechsel nach
