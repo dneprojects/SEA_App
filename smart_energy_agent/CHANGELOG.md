@@ -1,0 +1,19 @@
+# Changelog
+
+## 1.0.0
+
+First public release.
+
+- Day plan from PV forecast, tariff and consumption; the devices follow the plan
+- PV surplus for battery, wallbox, immersion heater, heat pump and loads by priority
+- Tariffs: fixed price, peak/off-peak or dynamic; charging and consumption moved to cheap hours
+- Several batteries, each bank controlled on its own
+- Wallbox: surplus charging, minimum state of charge, charging sessions with departure time
+- Appliances start in the cheapest window before their deadline
+- Heating: heating curve guided by the rooms, setpoint raise, setback for absence and holiday
+- Hot water: circulation by draw times, never lowered below 40 °C
+- Feed-in limit, negative exchange prices, §14a dimming
+- History, savings and analyses
+- Device in the Habitron integration; actions via HA services
+- Stopping or updating the app hands back battery, surplus loads, surplus heating raises and the PV limit; appliances and charging cars run on
+- After a restart a charging car charges on while its state of charge is not yet readable

@@ -1,0 +1,50 @@
+# Home Assistant App (formerly add-on) configuration for Smart Energy Agent.
+name: Smart Energy Agent
+version: "1.0.0"
+slug: smart_energy_agent
+description: >-
+  Energy manager for Home Assistant: uses PV surplus and cheap tariffs for
+  battery, wallbox, heat pump, hot water and appliances, plans the day ahead
+  and shows what it saves.
+url: "https://github.com/dneprojects/SEA_App"
+# Preferred reference: the generic multi-arch manifest image published by the
+# CI workflow (publish-multi-arch-manifest). The Supervisor resolves the right
+# architecture from the manifest.
+image: "ghcr.io/dneprojects/smart_energy_agent"
+arch:
+  - aarch64
+  - amd64          # x86-64 (Intel NUC u. Ä.); Pi bleibt aarch64
+init: false
+ingress: true
+ingress_port: 7790
+panel_icon: mdi:transmission-tower
+panel_title: Smart Energy Agent
+panel_admin: false           # show the sidebar panel to non-admin users too
+hassio_api: true
+homeassistant_api: true
+# the Habitron integration finds SEA's API (/api/v1) through the Supervisor's discovery
+discovery:
+  - habitron
+# Persistent storage for config (JSON) and history (SQLite). The addon_config
+# share is mounted at /config inside the container (host: /addon_configs/<slug>)
+# and survives restart, update and uninstall.
+map:
+  - addon_config:rw
+options:
+  log_level: info
+  # Storage location for the SQLite history AND all JSON settings (they live in
+  # the same folder). Defaults to /config (the addon_config mount point) so
+  # settings survive a restart/update/uninstall; can be pointed to a mounted
+  # SSD/share later. NOTE: must be /config, not /addon_config (not a mount point).
+  history_db_path: "/config/smart_energy_agent.db"
+  # Hard cap for raw history retention (days) to protect SD-card lifetime.
+  history_retention_days: 90
+  # Allow the in-app expert mode (controller gains, write interval, device
+  # wiring, custom rules). Changing add-on options requires an HA admin, so
+  # this acts as the admin lock for the expert settings.
+  expert: false
+schema:
+  log_level: list(debug|info|decision|warning|error)?
+  history_db_path: str?
+  history_retention_days: int(1,3650)?
+  expert: bool?
