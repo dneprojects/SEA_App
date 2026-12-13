@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- No backup is written while no plant is set up, and a recovery skips backups of an empty plant
+- Dialogs dim and blur the page behind them; a click beside no longer closes them, each has its own button to close
+
 ## 1.0.0
 
 First public release.
