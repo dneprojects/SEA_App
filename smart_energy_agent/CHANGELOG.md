@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Heating curve raise: a general message; under „Details“ a table of which room fell short on which day, with set and lowest temperature and the day's lowest outdoor temperature
+- Wallbox phase switching: with low surplus SEA charges on one phase from 1.4 kW and switches back to three when the sun allows; set up as an entity or action
+
 ## 1.0.1
 
 - No backup is written while no plant is set up, and a recovery skips backups of an empty plant

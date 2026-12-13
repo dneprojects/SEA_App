@@ -1,6 +1,6 @@
 # Home Assistant App (formerly add-on) configuration for Smart Energy Agent.
 name: Smart Energy Agent (Beta)
-version: "1.0.1-beta.0"
+version: "1.0.2-beta.0"
 slug: smart_energy_agent_beta
 description: >-
   Energy manager for Home Assistant: uses PV surplus and cheap tariffs for
