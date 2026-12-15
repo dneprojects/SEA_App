@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Documentation lists the manual and the license information: every Python package SEA ships, with its license text
+
 ## 1.0.2
 
 - Heating curve raise: a general message; under „Details“ a table of which room fell short on which day, with set and lowest temperature and the day's lowest outdoor temperature
