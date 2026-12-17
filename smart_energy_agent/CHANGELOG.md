@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- Phone: fields and buttons are more compact; a button in a table row is as high as its fields
+
 ## 1.0.3
 
 - Documentation lists the manual and the license information: every Python package SEA ships, with its license text
