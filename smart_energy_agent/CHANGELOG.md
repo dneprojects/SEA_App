@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Energy flow: a wallbox drawing clearly more than its own cars shows a guest car with the rest
+
 ## 1.0.4
 
 - Phone: fields and buttons are more compact; a button in a table row is as high as its fields
