@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.5
 
 - Energy flow: a wallbox drawing clearly more than its own cars shows a guest car with the rest
 
