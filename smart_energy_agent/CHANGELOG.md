@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Heating curve: lowered until the most demanding quarter of the rooms has its valves open 80 % of the time (best for a heat pump); the advice shows each room's open share
+- Heating curve advice: the table's shading also shows on every second row
+
 ## 1.0.6
 
 - Heating curve advice: a room counts as too cold by the heat it missed with its valve open, airing ignored, past days judged anew; the curve is raised only when enough of a circuit's rooms are short; a room too cold on its own gets its own notice; short mostly on cold days asks for the slope
