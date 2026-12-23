@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.7
 
 - Heating curve: lowered until the most demanding quarter of the rooms has its valves open 80 % of the time (best for a heat pump); the advice shows each room's open share
 - Heating curve advice: the table's shading also shows on every second row
