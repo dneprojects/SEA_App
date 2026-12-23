@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.0.6
 
-- Heating curve advice: a room counts as too cold by the heat it missed with its valve open (from 4 K × h beyond half a Kelvin), past days judged anew, airing (a fast fall) not counted; a day counts once a quarter of the circuit's rooms were too cold; a room too cold whatever the weather or alone has its own notice and no longer raises the curve; short mostly on cold days asks for the slope, on any day for the set temperature
+- Heating curve advice: a room counts as too cold by the heat it missed with its valve open, airing ignored, past days judged anew; the curve is raised only when enough of a circuit's rooms are short; a room too cold on its own gets its own notice; short mostly on cold days asks for the slope
 
 ## 1.0.5
 
