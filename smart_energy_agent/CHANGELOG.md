@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Heating curve advice: a room counts as too cold by the heat it missed with its valve open (from 4 K × h beyond half a Kelvin), past days judged anew, airing (a fast fall) not counted; a day counts once a quarter of the circuit's rooms were too cold; a room too cold whatever the weather or alone has its own notice and no longer raises the curve; short mostly on cold days asks for the slope, on any day for the set temperature
+
 ## 1.0.5
 
 - Energy flow: a wallbox drawing clearly more than its own cars shows a guest car with the rest
